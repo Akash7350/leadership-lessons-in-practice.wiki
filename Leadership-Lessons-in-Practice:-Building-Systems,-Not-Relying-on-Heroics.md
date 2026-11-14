@@ -26,4 +26,13 @@ Still learning, one lesson at a time.
 Original article: https://www.linkedin.com/pulse/airborne-way-what-five-jumps-taught-me-leadership-ani-chaudhuri-wkizc/ 
 Cridit goes to [Ani Chaudhuri](https://www.linkedin.com/in/anionline/)
 
-📌 WhatsApp Community: https://chat.whatsapp.com/GZg99XcNTUo7i8GEafTNHG?utm_source=chatgpt.com 
+### 🌐 Connect & Learn
+
+🎥 **YouTube — ZeroSpace Security**
+https://www.youtube.com/@ZeroSpaceSecurity
+
+📌 **Join the WhatsApp Community**
+https://chat.whatsapp.com/GZg99XcNTUo7i8GEafTNHG
+
+🔗 **Connect with me on LinkedIn**
+https://www.linkedin.com/in/akashrathod708/
